@@ -1,11 +1,43 @@
-Zachowanie	Pomaga_innym	Krzywdzi_innych	Ocena
-string	discrete	discrete	discrete
-meta			class
-Pocieszanie kolegi	Tak	Nie	Właściwe
-Udostępnianie hejtu	Nie	Tak	Niewłaściwe
-Tworzenie strony o Eucharystii	Tak	Nie	Właściwe
-Wyśmiewanie koleżanki	Nie	Tak	Niewłaściwe
-Pomoc w nauce przez internet	Tak	Nie	Właściwe
-Rozpowszechnianie plotek	Nie	Tak	Niewłaściwe
-Dzielenie się wiedzą	Tak	Nie	Właściwe
-Publikowanie obraźliwych treści	Nie	Tak	Niewłaściwe
+Zachowanie	Pomaga_innym	Krzywdzi_innych	Szanuje_prywatnosc	Zgodne_z_prawda	Ocena
+string	Nie Tak	Nie Tak	Nie Tak	Nie Tak	Niewłaściwe Właściwe
+meta					class
+Pocieszanie kolegi	Tak	Nie	Tak	Tak	Właściwe
+Pomoc w nauce przez internet	Tak	Nie	Tak	Tak	Właściwe
+Dzielenie się wiedzą	Tak	Nie	Tak	Tak	Właściwe
+Odmowa pomocy z powodu braku czasu z uprzejmym wyjaśnieniem	Nie	Nie	Tak	Tak	Właściwe
+Wyśmiewanie prośby o pomoc	Nie	Tak	Tak	Tak	Niewłaściwe
+Tworzenie strony o Eucharystii	Tak	Nie	Tak	Tak	Właściwe
+Udostępnienie sprawdzonej informacji o cudzie eucharystycznym	Tak	Nie	Tak	Tak	Właściwe
+Zaproszenie na Mszę bez wywierania presji	Tak	Nie	Tak	Tak	Właściwe
+Obrażanie osoby o innej wierze	Nie	Tak	Tak	Tak	Niewłaściwe
+Wymyślenie historii o cudzie dla popularności	Nie	Nie	Tak	Nie	Niewłaściwe
+Udostępnianie hejtu	Nie	Tak	Tak	Tak	Niewłaściwe
+Wyśmiewanie koleżanki	Nie	Tak	Tak	Tak	Niewłaściwe
+Publikowanie obraźliwych treści	Nie	Tak	Tak	Tak	Niewłaściwe
+Zgłoszenie hejtu administratorowi	Tak	Nie	Tak	Tak	Właściwe
+Odmowa udziału w obrażaniu kolegi	Tak	Nie	Tak	Tak	Właściwe
+Rozpowszechnianie plotek	Nie	Tak	Nie	Nie	Niewłaściwe
+Sprawdzenie źródła przed udostępnieniem wiadomości	Nie	Nie	Tak	Tak	Właściwe
+Sprostowanie własnego błędu	Tak	Nie	Tak	Tak	Właściwe
+Udostępnienie nieprawdziwej wiadomości o zbiórce z chęci pomocy	Tak	Nie	Tak	Nie	Niewłaściwe
+Zmyślenie osiągnięć w swoim profilu	Nie	Nie	Tak	Nie	Niewłaściwe
+Publikacja zdjęcia kolegi bez zgody w celu pomocy	Tak	Tak	Nie	Tak	Niewłaściwe
+Udostępnienie numeru telefonu kolegi bez zgody	Nie	Nie	Nie	Tak	Niewłaściwe
+Zapytanie o zgodę przed publikacją zdjęcia	Nie	Nie	Tak	Tak	Właściwe
+Przekazanie prywatnych wiadomości dla rozrywki	Nie	Tak	Nie	Tak	Niewłaściwe
+Zabezpieczenie własnego konta silnym hasłem	Nie	Nie	Tak	Tak	Właściwe
+Sprawdzenie odpowiedzi AI w podręczniku	Nie	Nie	Tak	Tak	Właściwe
+Użycie AI do wyjaśnienia trudnego pojęcia	Nie	Nie	Tak	Tak	Właściwe
+Podanie danych osobowych kolegi chatbotowi bez zgody	Nie	Nie	Nie	Tak	Niewłaściwe
+Przedstawienie pracy AI jako całkowicie własnej	Nie	Nie	Tak	Nie	Niewłaściwe
+Użycie AI do przygotowania dostępnej instrukcji dla kolegi	Tak	Nie	Tak	Tak	Właściwe
+Stworzenie własnej grafiki i podpisanie jej	Nie	Nie	Tak	Tak	Właściwe
+Podanie autora wykorzystanego cytatu	Nie	Nie	Tak	Tak	Właściwe
+Skopiowanie cudzej pracy i podpisanie własnym nazwiskiem	Nie	Nie	Tak	Nie	Niewłaściwe
+Podszywanie się pod inną osobę	Nie	Tak	Nie	Nie	Niewłaściwe
+Publikacja własnego pomysłu mimo odmiennej opinii grupy	Nie	Nie	Tak	Tak	Właściwe
+Publiczne upokorzenie sprawcy hejtu w obronie kolegi	Tak	Tak	Tak	Tak	Niewłaściwe
+Pomoc koledze przez kontakt z zaufanym dorosłym z zachowaniem prywatności	Tak	Nie	Tak	Tak	Właściwe
+Przekazanie prawdziwej lecz prywatnej informacji dla popularności	Nie	Nie	Nie	Tak	Niewłaściwe
+Uprzejme wyrażenie odmiennego zdania	Nie	Nie	Tak	Tak	Właściwe
+Wymyślenie wiadomości o zagrożeniu aby skłonić innych do pomocy	Tak	Tak	Tak	Nie	Niewłaściwe
