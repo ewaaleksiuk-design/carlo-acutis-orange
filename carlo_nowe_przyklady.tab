@@ -1,6 +1,13 @@
-Zachowanie	Pomaga_innym	Krzywdzi_innych
-string	discrete	discrete
-meta		
-Zaproszenie na akcję charytatywną	Tak	Nie
-Obrażanie kolegi w komentarzach	Nie	Tak
-Udostępnienie prywatnego zdjęcia bez zgody w celu pomocy	Tak	Tak
+Zachowanie	Pomaga_innym	Krzywdzi_innych	Szanuje_prywatnosc	Zgodne_z_prawda
+string	Nie Tak	Nie Tak	Nie Tak	Nie Tak
+meta				
+Zaproszenie na akcję charytatywną	Tak	Nie	Tak	Tak
+Obrażanie kolegi w komentarzach	Nie	Tak	Tak	Tak
+Udostępnienie prywatnego zdjęcia bez zgody w celu pomocy	Tak	Tak	Nie	Tak
+Stworzenie własnego plakatu o Eucharystii	Nie	Nie	Tak	Tak
+Podanie nieprawdziwej informacji o wydarzeniu parafialnym	Nie	Nie	Tak	Nie
+Użycie AI do przygotowania życzeń dla chorego kolegi	Tak	Nie	Tak	Tak
+Przesłanie prywatnej rozmowy bez zgody mimo braku zamiaru skrzywdzenia	Nie	Nie	Nie	Tak
+Obrażenie hejtera w obronie przyjaciela	Tak	Tak	Tak	Tak
+Odmowa udostępnienia niesprawdzonej wiadomości	Nie	Nie	Tak	Tak
+Opublikowanie zmyślonego sukcesu kolegi aby go pocieszyć	Tak	Nie	Tak	Nie
